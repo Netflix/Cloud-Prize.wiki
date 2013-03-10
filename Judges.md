@@ -13,7 +13,15 @@ I'm an author, speaker, consultant, and general loud-mouth on software developme
 
 ### VP Cloud and Platform Engineering at Netflix
 
+## Werner Vogels
 
+### CTO at Amazon.com
+
+Dr. Werner Vogels is Vice President and Chief Technology Officer at Amazon where he is responsible for driving the company's technology vision, which is to continuously enhance the innovation on behalf of Amazon's customers at a global scale.
+
+Prior to joining Amazon, he worked as a research scientist at Cornell University where he was a principal investigator in several research projects that target the scalability and robustness of mission-critical enterprise computing systems. He has held positions of VP of Technology and CTO in companies that handled the transition of academic technology into industry.
+
+Vogels holds a Ph.D. from the Free University in Amsterdam and has authored many articles for journals and conferences, most of them on distributed systems technologies for enterprise computing.
 
 ## Simon Wardley
 
@@ -35,12 +43,3 @@ Simon is a regular presenter at conferences worldwide, and was voted as one of t
 Joe Weinman is responsible for leading Telx’s fast-growing cloud services business development and strategy. He joined Telx® with over 30 years of experience in executive leadership positions at AT&T, Hewlett-Packard, and Bell Laboratories, in areas such as corporate strategy, business development, product management, operations, and R&D. Named a “Top 10 Cloud Computing Leader” by TechTarget, Weinman is a frequent keynote speaker, blogger and the founder of Cloudonomics—a rigorous, multidisciplinary approach to valuing the cloud—and the author ofCloudonomics: The Business Value of Cloud Computing, available from booksellers worldwide in ebook and hardcover editions. He has been awarded 16 U.S. and international patents in diverse fields and has been showcased in numerous global broadcasts, print and online publications. He has a Bachelors and Masters in Computer Science from Cornell University and UW-Madison respectively, and has completed Executive Education at the International Institute for Management Development in Lausanne.
 
 
-## Werner Vogels
-
-### CTO at Amazon.com
-
-Dr. Werner Vogels is Vice President and Chief Technology Officer at Amazon where he is responsible for driving the company's technology vision, which is to continuously enhance the innovation on behalf of Amazon's customers at a global scale.
-
-Prior to joining Amazon, he worked as a research scientist at Cornell University where he was a principal investigator in several research projects that target the scalability and robustness of mission-critical enterprise computing systems. He has held positions of VP of Technology and CTO in companies that handled the transition of academic technology into industry.
-
-Vogels holds a Ph.D. from the Free University in Amsterdam and has authored many articles for journals and conferences, most of them on distributed systems technologies for enterprise computing.

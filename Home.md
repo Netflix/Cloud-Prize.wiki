@@ -26,7 +26,7 @@ Still interested? On to the fine print then! And, because of the serious amount 
 
 ## Contest Rules, Terms and Conditions
 
-### [Contest Rules (pdf)](https://github.com/Netflix/Cloud-Prize/blob/master/Netflix%20Cloud%20Prize%20Contest_Rules_20130313.pdf)
+### [Contest Rules (pdf)](https://github.com/Netflix/Cloud-Prize/blob/master/Netflix%20Cloud%20Prize%20Contest_Rules_20130313.pdf?raw=true)
 
 ### Term
 The Contest entry period commences on March 13th, 2013 (8:00 pm PDT) and continues until September 15th, 2013 (11:59 pm PDT) (the "Contest Term"). No additional registrations or Contest submissions will be accepted after the close of the Contest Term. 

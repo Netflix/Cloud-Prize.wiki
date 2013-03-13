@@ -1,9 +1,9 @@
 h3. Rules and Information
-* Rules
+* "Rules":https://github.com/Netflix/Cloud-Prize/wiki/Rules
 * "Entry Form":https://github.com/Netflix/Cloud-Prize/blob/master/README.rdoc
 * "Categories":https://github.com/Netflix/Cloud-Prize/wiki/Categories
 * "Judges":https://github.com/Netflix/Cloud-Prize/wiki/Judges
 
 h3. Submission Documentation
 * "Description":https://github.com/Netflix/Cloud-Prize/wiki/Description
-* "Pull Requests":"https://github.com/Netflix/Cloud-Prize/wiki/Pull Requests"
+* "Pull Requests":https://github.com/Netflix/Cloud-Prize/wiki/PullRequests

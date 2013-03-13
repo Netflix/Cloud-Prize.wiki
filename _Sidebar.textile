@@ -6,4 +6,4 @@ h3. Rules and Information
 
 h3. Submission Documentation
 * "Description":https://github.com/Netflix/Cloud-Prize/wiki/Description
-* "Pull Requests":https://github.com/Netflix/Cloud-Prize/wiki/Pull Requests
+* "Pull Requests":"https://github.com/Netflix/Cloud-Prize/wiki/Pull Requests"

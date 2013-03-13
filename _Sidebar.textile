@@ -1,4 +1,4 @@
-### Contest Documentation
+Contest Documentation
 Rules
 Entry Form
 [Categories](https://github.com/Netflix/Cloud-Prize/wiki/Categories)

@@ -1,4 +1,3 @@
-
 ### Best Example Application Mash-up
 Code that pulls together all the services, along with tutorial documentation that explains how it works and how to extend it.
 
@@ -6,7 +5,7 @@ Code that pulls together all the services, along with tutorial documentation tha
 Autonomous code that helps operate the platform, often clients of [Edda](https://github.com/Netflix/edda/wiki)'s historical state database.
 
 ### Best Contribution to Code Quality
-Tests, fixes, improvements to robustness and antifragility, new code testing tools. Since this may be aggregated across many pull requests for test cases and bugs, they should be listed and documented in the entry.
+Tests, fixes, improvements to robustness and antifragility, new code testing tools. Since this may be aggregated across many pull requests for test cases and bugs, they should be listed and documented in the Submission.
 
 ### Best New Feature
 The missing link, the one thing no-one thought of doing, that makes a big difference to a project.
@@ -18,7 +17,7 @@ Integration with existing monitoring and alerting tools, and/or completely new t
 Portability across languages, operating systems, data stores, between cloud and datacenter, and across various cloud APIs which increase the applicable scope of NetflixOSS. Converting fixed interfaces into pluggable patterns.
 
 ### Best Contribution to Performance Improvements
-New performance testing tools, results of performance tests and performance oriented bugs. Since this may be aggregated across many pull requests, they should be listed and documented in the entry.
+New performance testing tools, results of performance tests and performance oriented bugs. Since this may be aggregated across many pull requests, they should be listed and documented in the Submission.
 
 ### Best Datastore Integration
 Improved support for SQL and NoSQL databases, client library interfaces and operational automation.

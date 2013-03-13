@@ -1,7 +1,7 @@
 ## Contest Documentation
 ### Rules
 ### Categories
-### Judges
+### [Judges](https://github.com/Netflix/Cloud-Prize/wiki/Judges)
 ## Entry Documentation
 ### Description
 ### Pull Requests for Performance Improvements

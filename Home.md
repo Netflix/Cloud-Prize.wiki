@@ -1,3 +1,5 @@
+[Cloud Prize](http://github.com/Netflix/Cloud-Prize/wiki/images/950x250_BNR_CloudPrize_Attend_v3.jpg)
+
 # Overview
 Netflix has been trailblazing new ways to build cloud-native applications; we’ve shared our code, now it’s your turn.
 
@@ -76,5 +78,4 @@ Each Participant is eligible to win and be awarded only one (1) Prize.    The 10
 10.	Judges choice award
 Prizes will be to the Winner, and if Participant is a team, to the team leader. Netflix will declare the Winners on October 16th 2013, to give time for the Winners to arrange travel to AWS Re:Invent 2013 in Las Vegas, Nevada. 
 Any costs or expenses associated with the acceptance and use of the Prizes are the sole responsibility of the Winners. No substitutions or assignment of a Prize are permitted.
-
 

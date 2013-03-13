@@ -1,10 +1,14 @@
 ## Aino Vonge Corry
 
+![Aino](https://github.com/Netflix/Cloud-Prize/wiki/images/aino.jpg)
+
 ### Program Committee Chair for QCon/GOTO Conferences and Fellow, University of Aarhus
 
 Aino is chair of the program committees for many of the worldwide GOTO/QCon conferences, where she also sometimes gives talks. She teaches CS and how to teach at the university of Aarhus, Denmark. She also facilitates meetings and retrospectives, mostly in IT but also in other domains. She aims to be a metadeveloper; developing developers by teaching, facilitating, and creating good programs for IT conferences. Her phd thesis was about the interplay between OO design patterns and the development of OO languages.
 
 ## Martin Fowler
+
+![Martin](https://github.com/Netflix/Cloud-Prize/wiki/images/martin.jpg)
 
 ### Chief Scientist at ThoughtWorks
 
@@ -12,9 +16,13 @@ I'm an author, speaker, consultant, and general loud-mouth on software developme
 
 ## Yury Izrailevsky
 
+![Yury](https://github.com/Netflix/Cloud-Prize/wiki/images/yury.jpg)
+
 ### VP Cloud and Platform Engineering at Netflix
 
 ## Werner Vogels
+
+![Werner](https://github.com/Netflix/Cloud-Prize/wiki/images/werner.jpg)
 
 ### CTO at Amazon.com
 
@@ -25,6 +33,8 @@ Prior to joining Amazon, he worked as a research scientist at Cornell University
 Vogels holds a Ph.D. from the Free University in Amsterdam and has authored many articles for journals and conferences, most of them on distributed systems technologies for enterprise computing.
 
 ## Simon Wardley
+
+![Simon](https://github.com/Netflix/Cloud-Prize/wiki/images/simon.jpg)
 
 ### Researcher at Leading Edge Forum
 
@@ -38,6 +48,8 @@ Simon is a regular presenter at conferences worldwide, and was voted as one of t
 
  
 ## Joe Weinman
+
+![Joe](https://github.com/Netflix/Cloud-Prize/wiki/images/joe.jpg)
 
 ### Senior Vice President, Cloud Services and Strategy, Telx, Author of Cloudonomics: The Business Value of Cloud Computing
 

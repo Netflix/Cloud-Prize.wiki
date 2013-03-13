@@ -1,5 +1,5 @@
 h3. Rules and Information
-* "Rules":https://github.com/Netflix/Cloud-Prize/blob/master/Netflix%20Cloud%20Prize%20Contest_Rules_20130313.pdf?raw=true
+* "Download Rules":https://github.com/Netflix/Cloud-Prize/blob/master/Netflix%20Cloud%20Prize%20Contest_Rules_20130313.pdf?raw=true
 * "Entry Form":https://github.com/Netflix/Cloud-Prize/blob/master/README.rdoc
 * "Categories":https://github.com/Netflix/Cloud-Prize/wiki/Categories
 * "Judges":https://github.com/Netflix/Cloud-Prize/wiki/Judges

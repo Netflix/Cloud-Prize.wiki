@@ -4,7 +4,7 @@
 
 ### Program Committee Chair for QCon/GOTO Conferences and Fellow, University of Aarhus
 
-Aino is chair of the program committees for many of the worldwide GOTO/QCon conferences, where she also sometimes gives talks. She teaches CS and how to teach at the university of Aarhus, Denmark. She also facilitates meetings and retrospectives, mostly in IT but also in other domains. She aims to be a metadeveloper; developing developers by teaching, facilitating, and creating good programs for IT conferences. Her phd thesis was about the interplay between OO design patterns and the development of OO languages.
+Aino is chair of the program committees for many of the worldwide GOTO/QCon conferences, where she also sometimes gives talks. She teaches CS and how to teach at the university of Aarhus, Denmark. She also facilitates meetings and retrospectives, mostly in IT but also in other domains. She aims to be a metadeveloper; developing developers by teaching, facilitating, and creating good programs for IT conferences. Her PhD thesis was about the interplay between OO design patterns and the development of OO languages.
 
 ## Martin Fowler
 

@@ -1,4 +1,4 @@
-[Cloud Prize](http://github.com/Netflix/Cloud-Prize/wiki/images/950x250_BNR_CloudPrize_Attend_v3.jpg)
+![Cloud Prize](http://github.com/Netflix/Cloud-Prize/wiki/images/950x250_BNR_CloudPrize_Attend_v3.jpg)
 
 # Overview
 Netflix has been trailblazing new ways to build cloud-native applications; we’ve shared our code, now it’s your turn.

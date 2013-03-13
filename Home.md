@@ -71,10 +71,10 @@ Contest Prizes:	Ten (10) Grand Prize Winners.  Each Grand Prize Winner will rece
 * a cash prize of US$10,000 (Ten thousand U.S. dollars) (the “Cash Prize”); 
 * US$5,000 of AWS promotional credits redeemable at http://aws.amazon.com/awscredits (“AWS Credits”); and 
 * a three (3) days, two (2) nights trip for the Winner and one (1) guest to Las Vegas, Nevada, U.S.A. (the “AWS Re:Invent Trip”) consisting of the following: 
-** round-trip economy class air transportation for two (2) people from the major airport nearest Winner's residence to Las Vegas, Nevada (or, in Sponsor's sole discretion, US$500 in lieu of air travel if Winner lives within a 200 mile radius of Las Vegas); 
-** two (2) nights standard hotel accommodations for Winner and his/her guest at a hotel selected by Sponsor (one room, double occupancy; nightly rate and room tax only); 
-** one (1) ticket to AWS Re:Invent; and 
-** US$500 spending money.  
+    * round-trip economy class air transportation for two (2) people from the major airport nearest Winner's residence to Las Vegas, Nevada (or, in Sponsor's sole discretion, US$500 in lieu of air travel if Winner lives within a 200 mile radius of Las Vegas); 
+    * two (2) nights standard hotel accommodations for Winner and his/her guest at a hotel selected by Sponsor (one room, double occupancy; nightly rate and room tax only); 
+    * one (1) ticket to AWS Re:Invent; and 
+    * US$500 spending money.  
 
 Approximate Retail Value (“ARV”) of each Grand Prize (comprising of the Cash Prize, AWS Credits and the AWS Re:Invent Trip): US$20,000.  Total cumulative ARV of all prizing: US$200,000.
 

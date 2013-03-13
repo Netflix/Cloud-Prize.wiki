@@ -25,6 +25,9 @@ There is no cost to enter, no purchase required, and you need not be a Netflix s
 Still interested? On to the fine print then! And, because of the serious amount of money, there is some important legalese you need to attend to...
 
 ## Contest Rules, Terms and Conditions
+
+### [Contest Rules (pdf)](https://github.com/Netflix/Cloud-Prize/blob/master/Netflix%20Cloud%20Prize%20Contest_Rules_20130313.pdf)
+
 ### Term
 The Contest entry period commences on March 13th, 2013 (8:00 pm PDT) and continues until September 15th, 2013 (11:59 pm PDT) (the "Contest Term"). No additional registrations or Contest submissions will be accepted after the close of the Contest Term. 
 
@@ -94,4 +97,3 @@ Each Participant is eligible to win and be awarded only one (1) Prize. The 10 Gr
 Prizes will be to the Winner, and if Participant is a team, to the team leader. Netflix will declare the Winners on October 16th 2013, to give time for the Winners to arrange travel to AWS Re:Invent 2013 in Las Vegas, Nevada.
 
 Any costs or expenses associated with the acceptance and use of the Prizes are the sole responsibility of the Winners. No substitutions or assignment of a Prize are permitted.
-

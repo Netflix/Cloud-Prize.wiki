@@ -1,6 +1,7 @@
 ## Contest Documentation
 ### Rules
-### Categories
+### Entry Form
+### [Categories](https://github.com/Netflix/Cloud-Prize/wiki/Categories)
 ### [Judges](https://github.com/Netflix/Cloud-Prize/wiki/Judges)
 ## Entry Documentation
 ### Description

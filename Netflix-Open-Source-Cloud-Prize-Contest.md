@@ -4,6 +4,5 @@
 ### [Categories](https://github.com/Netflix/Cloud-Prize/wiki/Categories)
 ### [Judges](https://github.com/Netflix/Cloud-Prize/wiki/Judges)
 ## Entry Documentation
-### Description
-### Pull Requests for Performance Improvements
-### Pull Requests for Quality Improvements
+### [Description](https://github.com/Netflix/Cloud-Prize/wiki/Description)
+### [Pull Requests](https://github.com/Netflix/Cloud-Prize/wiki/Pull Requests)

@@ -13,8 +13,7 @@ The total cash prize is US$100,000. We have created ten categories with a US$10,
 ### Q) What is the anticipated outcome of the Cloud Prize competition?
 The Netflix Cloud Prize should help advance the state of the cloud and move it from a buzzword to more generally accepted technology and advance the understanding of what it takes to build applications for the cloud and to use the cloud.
 
-### Q) What do you mean, advancing understanding of building applications for the cloud and using the cloud?
-As we said, “cloud” is a buzzword so many people have heard of it, but few know how to use it. For example, a common misperception when it comes to cloud usage is that organizations can forklift their IT systems from traditional data center into the cloud. While technically possible, this approach doesn’t take advantage of many of the benefits the cloud can actually offer such as scalability and utility. The judges in the Netflix Cloud Prize competition will be looking to help advance building for the cloud, what we call “cloud native” applications.  
+For example, a common misperception when it comes to cloud usage is that organizations can forklift their IT systems from traditional data center into the cloud. While technically possible, this approach doesn’t take advantage of many of the benefits the cloud can actually offer such as scalability and utility. The judges in the Netflix Cloud Prize competition will be looking to help advance building for the cloud, what we call “cloud native” applications.  
 
 ### Q) What are the categories that teams can compete in and how did you select these?
 We picked categories based on the biggest needs as well as based on work we have already done in the cloud. The categories and brief descriptions are [summarized on this page].(https://github.com/Netflix/Cloud-Prize/wiki/Categories).
@@ -33,6 +32,15 @@ Information about the judges is [available on this page](https://github.com/Netf
 
 ### Q) Can international participants take part?
 Yes, provided they’re not from countries that the US government restricts.
+
+### Q) Why is the contest based on github?
+We host all our open source projects on github.com as do many other developers, so it was natural to build the cloud prize itself using github.
+
+### Q) Why does registration use MailChimp?
+We wanted a simple way to collect email addresses, but most github accounts don't publish email for their owners and there is no way to send a message to a github member directly. MailChimp provides a service that verifies the email address and supports global signup, then lets us send emails to the Contestants.
+
+### Q) Why should I also provide my mailing address via MailChimp?
+The mailing address is optional, however for local Contestants we will give advance notice of NetflixOSS Meetings held at Netflix in Los Gatos California. We may also decide to send cool stuff to Contestants who are making good progress, so we wanted a way for them to provide a place to send it.
 
 ### Q) What does Netflix do in the cloud?
 We are cloud pioneers. We started migrating to the cloud back in 2009 and the entire Netflix streaming service runs there. Everything you see when you’re browsing Netflix on any device is delivered from the cloud. We also use the cloud for Netflix features like the bookmarks that remember where you are in a certain TV show or movie. The US specific Netflix DVD service still runs in our datacenter.

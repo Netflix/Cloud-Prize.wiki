@@ -33,14 +33,14 @@ Information about the judges is [available on this page](https://github.com/Netf
 ### Q) Can international participants take part?
 Yes, provided they’re not from countries that the US government restricts.
 
-### Q) Why is the contest based on github?
-We host all our open source projects on github.com as do many other developers, so it was natural to build the cloud prize itself using github.
+### Q) Why is the contest based on GitHub?
+We host all our open source projects on github.com as do many other developers, so it was natural to build the cloud prize itself using GitHub.
 
 ### Q) Why does registration use MailChimp?
-We wanted a simple way to collect email addresses, but most github accounts don't publish email for their owners and there is no way to send a message to a github member directly. MailChimp provides a service that verifies the email address and supports global signup, then lets us send emails to the Contestants.
+We wanted a simple way to collect email addresses, but most GitHub accounts don't publish email for their owners and there is no way to send a message to a GitHub member directly. MailChimp provides a service that verifies the email address and supports global signup, then lets us send emails to the Contestants.
 
 ### Q) Why should I also provide my mailing address via MailChimp?
-The mailing address is optional, however for local Contestants we will give advance notice of NetflixOSS Meetings held at Netflix in Los Gatos California. We may also decide to send cool stuff to Contestants who are making good progress, so we wanted a way for them to provide a place to send it.
+The mailing address is optional, however for local Contestants we will give advance notice of NetflixOSS Meetings held at Netflix in Los Gatos, California. We may also decide to send cool stuff to Contestants who are making good progress, so we wanted a way for them to provide a place to send it.
 
 ### Q) What does Netflix do in the cloud?
 We are cloud pioneers. We started migrating to the cloud back in 2009 and the entire Netflix streaming service runs there. Everything you see when you’re browsing Netflix on any device is delivered from the cloud. We also use the cloud for Netflix features like the bookmarks that remember where you are in a certain TV show or movie. The US specific Netflix DVD service still runs in our datacenter.
@@ -60,9 +60,9 @@ By open sourcing our NetflixOSS platform we’re making it much easier for other
 
 We have built a set of tools that make the basic AWS service usable for any enterprise. We’re sharing these tools freely as open source projects and have seen increasing adoption by companies such as Intel and even the Obama election campaign.
 
-Q) What is the Netflix Open Source platform?
+### Q) What is the Netflix Open Source platform?
 We’ve published more than twenty components, tools, libraries and will be publishing more over the year, including a simple way to deploy all our tools in a platform like manner.
 
-Q) Is this a follow up to the Netflix Prize that ran from 2006-2009?
+### Q) Is this a follow up to the Netflix Prize that ran from 2006-2009?
 Besides there being a prize and Netflix being the one that awards it, there’s no similarity. The earlier Netflix Prize was focused on improving our recommendation algorithm, not related to the cloud.
  

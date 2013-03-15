@@ -16,7 +16,7 @@ The Netflix Cloud Prize should help advance the state of the cloud and move it f
 For example, a common misperception when it comes to cloud usage is that organizations can forklift their IT systems from traditional data center into the cloud. While technically possible, this approach doesn’t take advantage of many of the benefits the cloud can actually offer such as scalability and utility. The judges in the Netflix Cloud Prize competition will be looking to help advance building for the cloud, what we call “cloud native” applications.  
 
 ### Q) What are the categories that teams can compete in and how did you select these?
-We picked categories based on the biggest needs as well as based on work we have already done in the cloud. The categories and brief descriptions are [summarized on this page].(https://github.com/Netflix/Cloud-Prize/wiki/Categories).
+We picked categories based on the biggest needs as well as based on work we have already done in the cloud. The categories and brief descriptions are [summarized on this page](https://github.com/Netflix/Cloud-Prize/wiki/Categories).
 
 ### Q) Who can compete for the prize?
 Anyone or any team of people interested in cloud development. (We do have to exclude people from countries on the U.S. Treasury Office of Foreign Assets Control’s list of embargoed countries for which we cannot provide economic assistance.).  Current or former Netflix employees, and employees of Amazon Web Services are also not eligible.

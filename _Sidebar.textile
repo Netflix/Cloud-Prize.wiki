@@ -6,5 +6,5 @@ h3. Rules and Information
 * "FAQ":https://github.com/Netflix/Cloud-Prize/wiki/FAQ
 
 h3. Submission Documentation
-* "Description of the Submission":blob/master/Submission.md
-* "Pull Requests":https:blob/master/PullRequests.md
+* "Description of the Submission":~/Cloud-Prize/blob/master/Submission.md
+* "Pull Requests":https:~/Cloud-Prize/blob/master/PullRequests.md

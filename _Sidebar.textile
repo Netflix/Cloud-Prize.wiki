@@ -5,6 +5,3 @@ h3. Rules and Information
 * "Judges":https://github.com/Netflix/Cloud-Prize/wiki/Judges
 * "FAQ":https://github.com/Netflix/Cloud-Prize/wiki/FAQ
 
-h3. Submission Documentation
-* "Description of the Submission":~/Cloud-Prize/blob/master/Submission.md
-* "Pull Requests":https:~/Cloud-Prize/blob/master/PullRequests.md

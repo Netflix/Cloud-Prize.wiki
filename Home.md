@@ -1,8 +1,8 @@
 ![Cloud Prize](http://github.com/Netflix/Cloud-Prize/wiki/images/950x250_BNR_CloudPrize_Attend_v3.jpg)
 
-![Netflix and Open Source - slideshare that explains how everything fits together](http://www.slideshare.net/adrianco/netflix-and-open-source)
+[Netflix and Open Source - slideshare that explains how everything fits together](http://www.slideshare.net/adrianco/netflix-and-open-source)
 
-![Netflix Cloud Prize Announcement Techblog and Video](http://techblog.netflix.com/2013/03/netflixoss-meetup-series-1-episode-2.html)
+[Netflix Cloud Prize Announcement Techblog and Video](http://techblog.netflix.com/2013/03/netflixoss-meetup-series-1-episode-2.html)
 
 # Overview
 Netflix has been trailblazing new ways to build cloud-native applications; we’ve shared our code, now it’s your turn.

@@ -20,6 +20,8 @@ I'm an author, speaker, consultant, and general loud-mouth on software developme
 
 ### VP Cloud and Platform Engineering at Netflix
 
+Yury Izrailevsky serves as VP of Cloud Computing and Platform Engineering at Netflix, where he responsible for the product infrastructure development and operations, and the company’s big data and analytical platform. Cloud technology has been fundamental in supporting the fast growth of the Netflix streaming product, and is the technical foundation for the company’s global expansion. Prior to Netflix, Yury managed the Search Engine Core group at Yahoo, and oversaw the development of the Yahoo Data Warehouse. Yury has held various other engineering and management positions in several Silicon Valley companies, specializing in distributed systems, security and artificial intelligence. He has published several research papers and was awarded patents in the area of distributed systems.
+
 ## Werner Vogels
 
 ![Werner](https://github.com/Netflix/Cloud-Prize/wiki/images/werner.jpg)
